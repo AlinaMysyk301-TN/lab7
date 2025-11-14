@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Анкета для заповнення</title>
+</head>
+<body BGCOLOR="#F0F8FF"> <CENTER>
+	<h2>Завдання 3. Документ HTML, що містить форму для заповнення анкети за вказаним зразком</h2>
+        <H2>Анкета здобувача освіти</H2>
+        <HR SIZE="3" COLOR="BLUE">
+    </CENTER>
+    
+    <FORM ACTION="#" METHOD="POST">
+        
+        <P>
+            <B>Прізвище, Ім'я, По батькові:</B><BR>
+            <INPUT TYPE="TEXT" NAME="full_name" SIZE="60" MAXLENGTH="100" VALUE="" REQUIRED>
+        </P>
+
+        <P>
+            <B>Дата народження:</B><BR>
+            <INPUT TYPE="DATE" NAME="dob" REQUIRED>
+        </P>
+        
+        <P>
+            <B>Стать:</B>
+            <INPUT TYPE="RADIO" ID="male" NAME="gender" VALUE="Чоловіча">
+            <LABEL FOR="male">Чоловіча</LABEL>
+            
+            <INPUT TYPE="RADIO" ID="female" NAME="gender" VALUE="Жіноча">
+            <LABEL FOR="female">Жіноча</LABEL>
+        </P>
+
+        <P>
+            <B>На якому курсі Ви навчаєтесь?</B>
+            <SELECT NAME="course" REQUIRED>
+                <OPTION VALUE="" DISABLED SELECTED>-- Оберіть курс --</OPTION>
+                <OPTION VALUE="1">Перший</OPTION>
+                <OPTION VALUE="2">Другий</OPTION>
+                <OPTION VALUE="3">Третій</OPTION>
+                <OPTION VALUE="4">Четвертий</OPTION>
+                <OPTION VALUE="5">П'ятий</OPTION>
+            </SELECT>
+        </P>
+
+        <P>
+            <B>Які дисципліни ви вивчаєте на курсі? (Оберіть декілька):</B><BR>
+            <INPUT TYPE="CHECKBOX" NAME="disciplines[]" VALUE="WEB-програмування"> WEB-програмування <BR>
+            <INPUT TYPE="CHECKBOX" NAME="disciplines[]" VALUE="Бази даних"> Бази даних <BR>
+            <INPUT TYPE="CHECKBOX" NAME="disciplines[]" VALUE="Вища математика"> Вища математика <BR>
+            <INPUT TYPE="CHECKBOX" NAME="disciplines[]" VALUE="Фізика"> Фізика
+        </P>
+
+        <P>
+            <B>Напишіть декілька слів про себе:</B><BR>
+            <TEXTAREA NAME="about" ROWS="5" COLS="60"></TEXTAREA>
+        </P>
+
+        <HR>
+        
+        <P>
+            <INPUT TYPE="SUBMIT" VALUE="Відіслати анкету">
+            <INPUT TYPE="RESET" VALUE="Очистити форму">
+        </P>
+
+    </FORM>
+
+</body>
+</html>
